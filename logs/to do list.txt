@@ -1,0 +1,21 @@
+BUILD 1.5 - 21/4/26
+1. implement pause.py and the pause menu GUI
+    REQUIRED FUNCTIONALITY
+    - press music icon to swap between other background songs
+    - press pause button in gameview to switch to pauseview
+    - press play button in pauseview to switch to gameview
+2. make the pipes have randomly varying y values
+3. align the "coins" with 1 per pipe
+
+BUILD 1.6.1 1/6/26
+1. fix the empty ahh pause menu (✅ 1.7.1)
+2. switchable music please
+3. pymunk???????????
+4. deal with the infinite pipe generation bro. (✅ 1.7.1, up to 1330 ish pipes)
+5. side scrolling background please mate (✅ 1.7.1, sort of, kind of)
+6. can i have a lamborghini while you're at it ? cheers
+
+BUILD 1.7.1 6/6/26
+1. switchable music please
+2. PYMUNK ?! (not happening icl)
+3. make the side scrolling background look less dodgy
